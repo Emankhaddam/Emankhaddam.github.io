@@ -1,109 +1,23 @@
 {
-  "features": {
-    "about": true,
-    "projects": true,
-    "experience": true,
-    "skills": true,
-    "github_projects": true
-  },
-  "site": {
-    "title": "Emankhaddam",
-    "description": "Developer Portfolio",
-    "seo": {
-      "title": "Emankhaddam - Developer Portfolio",
-      "description": "Developer Portfolio of Emankhaddam",
-      "keywords": "developer, portfolio, github",
-      "author": "Emankhaddam",
-      "og_image": "https://avatars.githubusercontent.com/Emankhaddam",
-      "twitter_card": "summary_large_image",
-      "base_url": "https://Emankhaddam.github.io"
-    }
-  },
-  "header": {
-    "greeting": "Emankhaddam",
-    "tagline": "Developer and Creator."
-  },
-  "social_links": [
+  "name": "Eman Khaddam",
+  "title": "مطورة مشاريع Scratch و Python",
+  "bio": "أهلاً! أنا إيمان، أعرض هنا مشاريعي البرمجية بلغتي Scratch و Python.",
+  "projects": [
     {
-      "name": "GitHub",
-      "url": "https://github.com/Emankhaddam",
-      "icon": "github",
-      "required": true
+      "name": "مشروع Scratch - لعبتي الأولى",
+      "description": "لعبة تفاعلية صنعتها باستخدام Scratch",
+      "link": "رابط مشروعك على Scratch",
+      "language": "Scratch"
+    },
+    {
+      "name": "مشروع Python - حاسبة بسيطة",
+      "description": "برنامج حاسبة صنعته بلغة Python",
+      "link": "رابط مشروعك على GitHub أو Replit",
+      "language": "Python"
     }
   ],
-  "github_username": "Emankhaddam",
-  "about": {
-    "paragraphs": [
-      "Welcome to my portfolio! I'm passionate about creating amazing digital experiences and solving complex problems through code.",
-      "This portfolio showcases my journey, projects, and skills. Feel free to explore and get in touch if you'd like to collaborate!"
-    ]
-  },
-  "projects": {
-    "title": "Featured Projects",
-    "items": [
-      {
-        "name": "Portfolio Website",
-        "date": "April 20, 2026",
-        "description": [
-          "A modern, responsive portfolio website built with vanilla JavaScript",
-          "Features dark/light mode, dynamic content loading, and GitHub integration",
-          "Fully configurable through JSON with automated README generation"
-        ],
-        "picture": "assets/projects/Placeholder.png",
-        "link": {
-          "url": "https://Emankhaddam.github.io",
-          "title": "View Live Site"
-        }
-      }
-    ]
-  },
-  "experience": {
-    "title": "Professional Experience",
-    "jobs": [
-      {
-        "company": "Your Company Name",
-        "role": "Your Job Title",
-        "date": "Start Date - Present",
-        "responsibilities": [
-          "Add your key responsibilities and achievements here",
-          "Include specific technologies you worked with",
-          "Mention any notable projects or impact metrics",
-          "Update this section with your actual work experience"
-        ],
-        "logo": "assets/logos/Placeholder_Logo.png",
-        "logo_dark": "assets/logos/Placeholder_Logo.png"
-      }
-    ]
-  },
-  "skills": {
-    "title": "Skills & Technologies",
-    "categories": [
-      {
-        "name": "Programming Languages & Technologies",
-        "items": [
-          "JavaScript",
-          "Python",
-          "Java",
-          "TypeScript"
-        ]
-      },
-      {
-        "name": "Tools & Platforms",
-        "items": [
-          "Git",
-          "GitHub",
-          "VS Code",
-          "Docker"
-        ]
-      },
-      {
-        "name": "Certifications",
-        "items": [
-          {
-            "name": "Add your certification name here",
-            "url": "https://example.com/your-certification-link"
-          },
-          "You can also add certifications without links"
+  "skills": ["Scratch", "Python", "HTML", "CSS"]
+}          "You can also add certifications without links"
         ]
       }
     ]
